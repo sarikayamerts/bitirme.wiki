@@ -1,1 +1,0 @@
-We can store our notes in this wiki page.
